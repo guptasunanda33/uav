@@ -1,0 +1,7 @@
+simulation:
+  uav_count: 20
+  cluster_count: 4
+  uavs_per_cluster: 5
+  gcs_count: 4
+  telemetry_interval_seconds: 1
+  trusted_authority_enabled: true

@@ -1,0 +1,11 @@
+cryptography      
+pyyaml           
+pydantic          
+rich              
+orjson            
+requests          
+grpcio            
+grpcio-tools            
+pytest            
+psutil             
+networkx           
